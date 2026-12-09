@@ -1,0 +1,4 @@
+interface:
+  display_name: "口播动效卡制作"
+  short_description: "制作三类口播动效、全屏录屏证据、音效与章节进度条"
+  default_prompt: "Use $talking-head-motion-cards on the attached MP4 and matching SRT. Apply the three motion-card modes, add full-screen screen-recording evidence only where justified, keep all semantic windows exclusive with zero crossfade, and follow the static-to-sample-to-full approval gates."
